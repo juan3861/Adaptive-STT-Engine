@@ -1,0 +1,111 @@
+{
+  "timestamp": "2026-12-14 11:17:23",
+  "duration_sec": 182.16,
+  "completed_ops": 28,
+  "op_counts": {
+    "openai_ogg_opus": 7,
+    "ws_opus": 7,
+    "deepgram_pcm": 7,
+    "webrtc_rtp_opus": 7
+  },
+  "errors_count": 0,
+  "errors": [],
+  "leaked_runs_dirs": 0,
+  "final_active_ws": 0,
+  "final_active_webrtc": 0,
+  "rss_post_warmup_mb": 2257.6,
+  "rss_end_mb": 2309.9,
+  "rss_post_warmup_delta_mb": 52.3,
+  "timeline": [
+    {
+      "elapsed_sec": 0.0,
+      "rss_mb": 2257.6,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 0,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 22.8,
+      "rss_mb": 2262.2,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 4,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 49.7,
+      "rss_mb": 2303.1,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 8,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 73.3,
+      "rss_mb": 2304.0,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 12,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 99.8,
+      "rss_mb": 2305.0,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 16,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 115.0,
+      "rss_mb": 2309.6,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 19,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 135.9,
+      "rss_mb": 2309.6,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 22,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 153.7,
+      "rss_mb": 2309.6,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 24,
+      "errors": 0
+    },
+    {
+      "elapsed_sec": 182.1,
+      "rss_mb": 2309.9,
+      "active_ws": 0,
+      "active_webrtc": 0,
+      "gpu_circuit_state": "CLOSED",
+      "runs_dir_count": 26,
+      "completed_ops": 28,
+      "errors": 0
+    }
+  ]
+}

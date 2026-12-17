@@ -1,0 +1,65 @@
+{
+  "version": "2.0.0",
+  "titanet_intra_ruan_cosine": 0.9273,
+  "titanet_inter_foreign_cosine": 0.1269,
+  "equal_0db_combat_transcript": "Gravando a minha voz para ver se dá mais ou menos aproximadamente os 30 segundos.",
+  "far_4m_zone_estimate_m": 5.47,
+  "phone_ring_events": [
+    {
+      "category": "phone_ring",
+      "raw_label": "Narrowband Tonal Ring/Alert",
+      "confidence": 0.9469,
+      "start_ms": 0,
+      "end_ms": 2000
+    },
+    {
+      "category": "ambient_other",
+      "raw_label": "Sine wave",
+      "confidence": 0.7325,
+      "start_ms": 0,
+      "end_ms": 2000
+    }
+  ],
+  "orthogonal_adapters": [
+    "whisper_large_v3_turbo_q8_vulkan",
+    "sherpa_nemo_fastconformer_pt_int8"
+  ],
+  "ruan_30s_v2_transcript": "Eu vou Gravando a minha voz, para ver se dá mais ou menos aproximadamente os 30 segundos, esses 30 segundos tem que ficar bem rapidinho? Ele vai ter que pegar bem a minha voz, entendeu? e não pode ficar zoado, tem que ficar bem certinho, não pode passar dos 10 MB na casa, né? Então é isso, mais ou menos isso, então tem que gravar pelo menos os 30 segundinhos ali, né, mais ou menos por. aí. Ed, valeu.",
+  "ruan_30s_v2_confidence": 0.7981,
+  "isotonic_knots": [
+    [
+      0.0,
+      0.01
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      0.693,
+      0.995
+    ],
+    [
+      1.0,
+      0.995
+    ]
+  ],
+  "streaming_step_median_latency_ms": 170.19,
+  "streaming_partials_count": 7
+}

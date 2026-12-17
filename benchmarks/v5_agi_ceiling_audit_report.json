@@ -1,0 +1,86 @@
+{
+  "timestamp": "2026-12-07 16:27:01",
+  "health": {
+    "status": "ok",
+    "version": "5.0.0",
+    "parakeet_ptbr_active": true,
+    "native_dll_active": true,
+    "distil_ptbr_judge_available": true,
+    "dual_parallel_consensus": true,
+    "whisper_available": true,
+    "fastconformer_orthogonal_available": true,
+    "silero_vad_loaded": true,
+    "ten_vad_loaded": true,
+    "smart_turn_v3_available": true,
+    "gtcrn_neural_denoiser_loaded": true,
+    "dpdfnet2_available": true,
+    "voxlock_available": true,
+    "titanet_speaker_biometrics_loaded": true,
+    "zipformer_sed_loaded": true,
+    "arbiter_llm_available": true,
+    "wasapi_loopback_device": {
+      "index": 27,
+      "name": "Voicemeeter AUX Input (VB-Audio Voicemeeter VAIO) [Loopback]",
+      "sample_rate": 44100,
+      "channels": 2
+    },
+    "live_wasapi_aec_active": false,
+    "room_noise_floor_dbfs": -52.0,
+    "room_calibrated": false
+  },
+  "voxlock_0db_cocktail_party": {
+    "speaker_sim": 0.6922,
+    "latency_ms": 7923.99,
+    "text": "Gravando a minha voz pra ver se dá mais ou menos."
+  },
+  "wer_30s": {
+    "raw_wer": 0.025,
+    "v5_wer": 0.025,
+    "notes": "dual_parallel(parakeet=3893ms,whisper=6329ms);third_judge_resolved=3",
+    "text": "Gravando a minha voz, para ver se dá mais ou menos aproximadamente os 30 segundos. Esses 30 segundos tem que ser bem rapidinho, porque ele vai ter que pegar bem a minha voz, entendeu? E não pode ficar zoado. Tem que ficar bem certinho. Não pode passar dos 10 MB, no caso, né? Então é isso. Mais ou menos isso. Então tem que gravar pelo menos os 30 segundinhos ali, né? Mais ou menos por aí. Verdade! Valeu."
+  },
+  "websocket_and_sdk": {
+    "ws": {
+      "phantom_finals": 0,
+      "partials": 3,
+      "smart_turn_probs": [
+        0.5877,
+        0.9885
+      ],
+      "final_sys": "Gravando a minha voz. para ver se."
+    },
+    "metrics": {
+      "total_calls": 7,
+      "fast_accepts": 4,
+      "dual_consensus_calls": 2,
+      "third_judge_calls": 2,
+      "voxlock_extractions": 1,
+      "deep_reprocesses": 0,
+      "surgical_repairs": 0,
+      "native_dll_active": true,
+      "parakeet_ptbr_active": true,
+      "voxlock_available": true,
+      "dpdfnet2_available": true,
+      "ten_vad_loaded": true,
+      "smart_turn_v3_available": true,
+      "mean_latency_ms": 4763.3,
+      "p50_latency_ms": 825.06,
+      "p95_latency_ms": 7923.99,
+      "p99_latency_ms": 7923.99,
+      "error_memory_entries": 2,
+      "vocabulary_size": 11,
+      "admission_gate": {
+        "heavy_slots": 2,
+        "waiting": 0,
+        "running": 1,
+        "completed": 5,
+        "max_queue_wait_ms": 0.02,
+        "mean_queue_wait_ms": 0.02
+      },
+      "active_ws_sessions": 1,
+      "smart_turn_holds": 0,
+      "room_noise_floor_dbfs": -52.0,
+      "live_wasapi_aec_active": false
+    }
+  }
+}

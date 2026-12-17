@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-16 09:37:23",
+  "health_flags": {
+    "opus_ws_transport_available": true,
+    "webrtc_rtp_transport_available": true,
+    "webrtc_aec3_10ms_available": true,
+    "gpu_circuit_state": "CLOSED"
+  },
+  "openai_ogg_opus": {
+    "ogg_bytes": 10187,
+    "pcm16_bytes": 132800,
+    "compression_ratio": 13.04,
+    "text": "Gravando a minha voz para ver se."
+  },
+  "ws_opus": {
+    "opus_packets": 209,
+    "raw_pcm16_bytes": 132800,
+    "opus_wire_bytes": 9716,
+    "compression_ratio": 13.67,
+    "ws_opus_partials": 10,
+    "ws_opus_final": "Gravando a minha voz para ver se.",
+    "deepgram_opus_partials": 10,
+    "deepgram_opus_final": "Gravando a minha voz para ver se."
+  },
+  "webrtc_rtp_opus": {
+    "session_id": "041887ebb804",
+    "ice_state": "complete",
+    "datachannel_partials": 9,
+    "datachannel_final": "Gravando a minha voz para ver se.",
+    "sessions_after_close": 0
+  },
+  "live_aec_toggle": {
+    "activated": true,
+    "device": "HBTV-3203HD-1 (NVIDIA High Definition Audio) [Loopback]",
+    "engine": "webrtc_aec3_10ms"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "timestamp": "2026-12-07 04:22:20",
+  "health": {
+    "status": "ok",
+    "version": "4.0.0",
+    "parakeet_ptbr_active": true,
+    "native_dll_active": true,
+    "distil_ptbr_judge_available": true,
+    "dual_parallel_consensus": true,
+    "whisper_available": true,
+    "fastconformer_orthogonal_available": true,
+    "silero_vad_loaded": true,
+    "gtcrn_neural_denoiser_loaded": true,
+    "titanet_speaker_biometrics_loaded": true,
+    "zipformer_sed_loaded": true,
+    "arbiter_llm_available": true,
+    "wasapi_loopback_device": {
+      "index": 27,
+      "name": "Voicemeeter AUX Input (VB-Audio Voicemeeter VAIO) [Loopback]",
+      "sample_rate": 44100,
+      "channels": 2
+    },
+    "live_wasapi_aec_active": false,
+    "room_noise_floor_dbfs": -52.11,
+    "room_calibrated": true
+  },
+  "wer_30s": {
+    "raw_wer": 0.025,
+    "v4_wer": 0.025,
+    "raw_ms": 5287.45,
+    "v4_ms": 19147.19,
+    "arbiter_notes": "dual_parallel(parakeet=4387ms,whisper=6644ms);third_judge_resolved=3",
+    "v4_text": "Gravando a minha voz, para ver se dá mais ou menos aproximadamente os 30 segundos. Esses 30 segundos tem que ser bem rapidinho, porque ele vai ter que pegar bem a minha voz, entendeu? E não pode ficar zoado. Tem que ficar bem certinho, não pode passar dos 10 MB, no caso, né? Então é isso, mais ou menos isso. Então tem que gravar pelo menos os 30 segundinhos ali, né? Mais ou menos por aí. Verdade! Valeu."
+  },
+  "parallel_6s": {
+    "parakeet_ms": 921.86,
+    "whisper_ms": 1889.29,
+    "sum_ms": 2811.15,
+    "actual_wall_ms": 2362.68,
+    "overall_confidence": 0.9572,
+    "text": "gravando a minha voz pra ver se dá mais ou menos aproximadamente os"
+  },
+  "far_frr": {
+    "false_accepts": 0,
+    "false_rejects": 0,
+    "far": 0.0,
+    "frr": 0.0,
+    "calibration": {
+      "calibrated": true,
+      "ema_floor_dbfs": -52.11,
+      "room_p85_dbfs": -51.77,
+      "dynamic_voice_threshold_dbfs": -44.5
+    }
+  },
+  "websocket_v4": {
+    "phantom_finals": 0,
+    "partials": 3,
+    "final_sys": "Gravando a minha voz para ver se dá.",
+    "final_raw": "Gravando a minha voz pra ver se dá mais"
+  }
+}

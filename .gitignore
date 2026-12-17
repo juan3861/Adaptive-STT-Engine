@@ -1,0 +1,60 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Runtime logs, ephemeral runs & local databases
+logs/
+runs/
+*.log
+*.sqlite3
+*.db
+
+# Heavy neural weights & native compiled binaries (documented in docs/MODEL_SETUP.md)
+models/
+bin/
+*.onnx
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.dll
+*.exe
+*.so
+*.dylib
+
+# Personal voice biometrics & local audio recordings (PRIVACY CRITICAL)
+learning_store/*.wav
+learning_store/*.npy
+learning_store/*_voice_profile.json
+learning_store/*.sqlite3
+audio_samples/*.wav
+audio_samples/*.mp3
+audio_samples/*.ogg
+audio_samples/*.opus
+audio_samples/stress/
+audio_samples/smoke_out.json
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

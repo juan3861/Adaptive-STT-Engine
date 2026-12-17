@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-16 09:35:25",
+  "ultra_fast": {
+    "timestamp": "2026-12-16 09:23:02",
+    "inference_mode": "ultra_fast",
+    "fleurs_ptbr": {
+      "clips_evaluated": 100,
+      "total_ref_words": 2552,
+      "corpus_wer": 0.087,
+      "corpus_cer": 0.0535,
+      "median_rtf": 0.1524,
+      "p50_latency_ms": 2015.32,
+      "p95_latency_ms": 7930.21,
+      "mean_dnsmos_ovr": 3.358
+    },
+    "ruler_ptbr_commands": {
+      "clips_evaluated": 35,
+      "total_ref_words": 204,
+      "corpus_wer": 0.049,
+      "median_rtf": 0.3026,
+      "p50_latency_ms": 557.43
+    },
+    "memory_soak_stability": {
+      "rss_start_mb": 3441.3,
+      "rss_end_mb": 2229.8,
+      "rss_delta_mb": -1211.5,
+      "zero_copy_calls_total": 148,
+      "arbiter_interventions": 0
+    }
+  },
+  "superhuman_dual": {
+    "timestamp": "2026-12-16 09:35:25",
+    "inference_mode": "superhuman_dual",
+    "fleurs_ptbr": {
+      "clips_evaluated": 100,
+      "total_ref_words": 2552,
+      "corpus_wer": 0.0792,
+      "corpus_cer": 0.0475,
+      "median_rtf": 0.398,
+      "p50_latency_ms": 5743.74,
+      "p95_latency_ms": 16638.93,
+      "mean_dnsmos_ovr": 3.358
+    },
+    "ruler_ptbr_commands": {
+      "clips_evaluated": 35,
+      "total_ref_words": 204,
+      "corpus_wer": 0.0637,
+      "median_rtf": 0.5558,
+      "p50_latency_ms": 1053.83
+    },
+    "memory_soak_stability": {
+      "rss_start_mb": 2229.8,
+      "rss_end_mb": 3786.0,
+      "rss_delta_mb": 1556.2,
+      "zero_copy_calls_total": 283,
+      "arbiter_interventions": 3
+    }
+  }
+}

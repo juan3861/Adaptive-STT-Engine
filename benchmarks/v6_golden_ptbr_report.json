@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-13 19:30:48",
+  "inference_mode": "ultra_fast",
+  "fleurs_ptbr": {
+    "clips_evaluated": 30,
+    "total_ref_words": 794,
+    "corpus_wer": 0.0831,
+    "corpus_cer": 0.0485,
+    "median_rtf": 0.1344,
+    "p50_latency_ms": 1974.76,
+    "p95_latency_ms": 5067.12
+  },
+  "ruler_ptbr_commands": {
+    "clips_evaluated": 30,
+    "total_ref_words": 199,
+    "corpus_wer": 0.0402,
+    "median_rtf": 0.1598
+  },
+  "memory_soak_stability": {
+    "rss_start_mb": 2650.7,
+    "rss_end_mb": 2680.3,
+    "rss_delta_mb": 29.6,
+    "zero_copy_calls_total": 83
+  }
+}

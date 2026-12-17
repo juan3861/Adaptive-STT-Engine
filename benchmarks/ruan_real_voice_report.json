@@ -1,0 +1,65 @@
+{
+  "voice_profile": {
+    "speaker": "Mestre Ruan",
+    "signature_dim": 48,
+    "files_enrolled": 5,
+    "total_voiced_sec_analyzed": 245.62,
+    "f0_median_hz": 118.52,
+    "intra_speaker_cosine_mean": 0.962,
+    "intra_speaker_cosine_min": 0.9266,
+    "sources": [
+      {
+        "file": "Gravando (7).wav",
+        "analyzed_sec": 75.0,
+        "voiced_sec": 53.54,
+        "f0_median_hz": 114.29
+      },
+      {
+        "file": "Gravando (8).wav",
+        "analyzed_sec": 75.0,
+        "voiced_sec": 53.86,
+        "f0_median_hz": 119.4
+      },
+      {
+        "file": "Gravando (9).wav",
+        "analyzed_sec": 75.0,
+        "voiced_sec": 50.19,
+        "f0_median_hz": 118.52
+      },
+      {
+        "file": "minha voz 30 segundos menos de 10 mb.wav",
+        "analyzed_sec": 30.56,
+        "voiced_sec": 28.99,
+        "f0_median_hz": 132.23
+      },
+      {
+        "file": "minha_voz.wav.wav",
+        "analyzed_sec": 75.0,
+        "voiced_sec": 59.04,
+        "f0_median_hz": 108.84
+      }
+    ],
+    "signature_path": "F:\\ADAPTIVE_STT_ENGINE\\learning_store\\target_voice_signature.npy"
+  },
+  "inter_speaker_cosine_vs_tts": 0.5413,
+  "ruan_30s_transcription": {
+    "text": "Estou gravando a minha voz para ver se dá aproximadamente os 30 segundos. Esses 30 segundos tem que ser bem rapidinho , porque ele vai ter que pegar bem a minha voz e não pode ficar azulado. Tem que ficar bem certinho e não pode passar dos 10 MB no caso. Então é isso, mais ou menos isso. Então tem que gravar ar pelo menos os 30 segundos ali. Mais ou menos por aí. Valeu!",
+    "duration_sec": 30.56,
+    "estimated_snr_db": 12.55,
+    "environment": "fan_stationary",
+    "overall_confidence": 0.9758,
+    "uncertain_words": [],
+    "latency_ms": 19590.99,
+    "rtf": 0.6411
+  },
+  "combat_ruan_vs_tv": {
+    "reference": "Gravando a minha voz pra ver se dá mais ou menos aproximadamente uns 30 segundos. Esses 30 segundos tem que ser bem rapidinho porque",
+    "raw_whisper_text": "gravando a minha voz para ver se dá mais ou menos\n aproximadamente os 30 segundos.\n Esses 30 segundos tem que ser bem rapidinho, porque...",
+    "raw_whisper_wer": 0.0833,
+    "raw_whisper_false_insertions": 0,
+    "adaptive_stt_text": "Estou gravando a minha voz para ver se dá mais ou menos aproximadamente os 30 segundos. Esses 30 segundos tem que ser bem rapidinho porque...",
+    "adaptive_stt_wer": 0.125,
+    "adaptive_stt_false_insertions": 1,
+    "target_voice_similarity": 0.8736
+  }
+}

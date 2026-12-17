@@ -1,0 +1,83 @@
+{
+  "timestamp": "2026-12-06 00:30:35",
+  "health": {
+    "status": "ok",
+    "version": "3.0.0",
+    "native_dll_active": true,
+    "whisper_available": true,
+    "fastconformer_orthogonal_available": true,
+    "silero_vad_loaded": true,
+    "gtcrn_neural_denoiser_loaded": true,
+    "titanet_speaker_biometrics_loaded": true,
+    "zipformer_sed_loaded": true,
+    "arbiter_llm_available": true,
+    "wasapi_loopback_device": {
+      "index": 27,
+      "name": "Voicemeeter AUX Input (VB-Audio Voicemeeter VAIO) [Loopback]",
+      "sample_rate": 44100,
+      "channels": 2
+    }
+  },
+  "real_6s": {
+    "duration_sec": 6.5,
+    "total_latency_ms": 824.58,
+    "wall_ms": 830.53,
+    "rtf": 0.1269,
+    "backend_device": "Radeon RX 580 Vulkan Native DynCtx=384",
+    "text": "gravando a minha voz para ver se dá mais ou menos aproximadamente os."
+  },
+  "real_30s": {
+    "duration_sec": 30.56,
+    "total_latency_ms": 5945.09,
+    "wall_ms": 5953.89,
+    "rtf": 0.1945,
+    "chars": 405,
+    "text_preview": "gravando a minha voz para ver se dá mais ou menos aproximadamente os. 30 segundos, esses 30 segundos tem que ser bem rapidinho, porque ele vai ter que pegar bem"
+  },
+  "concurrent_burst_8x": {
+    "heavy_6s_a": {
+      "wall_ms": 1451.41,
+      "text": "gravando a minha voz para ver se dá mais ou menos aproximadamente os."
+    },
+    "heavy_6s_b": {
+      "wall_ms": 2500.08,
+      "text": "gravando a minha voz para ver se dá mais ou menos aproximadamente os."
+    },
+    "heavy_3s_c": {
+      "wall_ms": 7243.19,
+      "text": "Olá, eu sou o AetherMind. estou falando em Português do Brasil."
+    },
+    "fast_silence_1": {
+      "wall_ms": 131.14,
+      "text": ""
+    },
+    "fast_phone_ring_1": {
+      "wall_ms": 269.94,
+      "text": ""
+    },
+    "fast_far_4m_discard": {
+      "wall_ms": 305.27,
+      "text": ""
+    },
+    "fast_silence_2": {
+      "wall_ms": 154.65,
+      "text": ""
+    },
+    "fast_phone_ring_2": {
+      "wall_ms": 250.27,
+      "text": ""
+    }
+  },
+  "compare": {
+    "without_system_ms": 1756.7,
+    "with_system_ms": 816.81,
+    "speedup_ratio": 2.15
+  },
+  "stream_low_gain": {
+    "partials_count": 8,
+    "last_partial": "Gravando a minha voz para ver se dá mais ou menos",
+    "partial_p95_ms": 187.14,
+    "final_text": "gravando a minha voz para ver se dá mais ou menos a"
+  },
+  "runs_dir_count": 25
+}

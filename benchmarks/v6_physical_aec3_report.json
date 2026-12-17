@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-14 11:13:03",
+  "api_aec_toggle_device": "HBTV-3203HD-1 (NVIDIA High Definition Audio) [Loopback]",
+  "api_aec_engine": "webrtc_aec3_10ms",
+  "wasapi_loopback_device": "HBTV-3203HD-1 (NVIDIA High Definition Audio) [Loopback]",
+  "physical_mic_device": "Microfone (High Definition Audio Device)",
+  "physical_mic_sr": 96000,
+  "room_baseline_dbfs": -43.63,
+  "loopback_rms_dbfs": -31.46,
+  "mic_during_dbfs": -46.05,
+  "air_coupling_max_corr": 0.0228,
+  "measured_physical_delay_ms": 149.0,
+  "physical_air_coupling_detected": false,
+  "validation_mode": "hardware_in_the_loop_real_wasapi_plus_real_mic",
+  "hil_injected_delay_ms": 120.0,
+  "hil_echo_dbfs": -32.25,
+  "tracked_delay_ms": 120.0,
+  "aec3_erle_db": 18.55,
+  "double_talk_transcript": "gravando a minha voz para ver se dá mais ou menos"
+}

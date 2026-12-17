@@ -1,0 +1,60 @@
+name: CI — Syntax, Schemas & Benchmark Integrity
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install lightweight core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy scipy pydantic fastapi prometheus-client psutil requests
+
+      - name: Byte-compile all Python modules (syntax & import hygiene)
+        run: |
+          python -m compileall -q -f \
+            cli.py engine audio acoustic recognition intelligence learning api integration dashboard benchmarks tests scripts
+
+      - name: Validate core schemas, config, and benchmark JSON artifacts
+        run: |
+          python - <<'EOF'
+          import json
+          from pathlib import Path
+          from engine.config import EngineConfig, compute_dynamic_audio_ctx
+          from engine.schemas import AudioMetadata, VerifiedTranscriptResult
+
+          cfg = EngineConfig()
+          assert cfg.language == "pt"
+          assert compute_dynamic_audio_ctx(4.0) >= 512
+
+          meta = AudioMetadata(
+              segment_id="ci_smoke",
+              raw_audio_path="in_memory://ci.wav",
+              sha256_raw="0" * 64,
+              duration_sec=1.5,
+              rms_dbfs=-22.0,
+              peak_dbfs=-6.0,
+              estimated_snr_db=20.0,
+          )
+          res = VerifiedTranscriptResult(segment_id="ci_smoke", text="ok", overall_confidence=0.99, audio_metadata=meta)
+          dumped = res.model_dump(mode="json")
+          assert dumped["text"] == "ok"
+
+          for jf in sorted(Path("benchmarks").glob("*.json")):
+              data = json.loads(jf.read_text(encoding="utf-8"))
+              assert isinstance(data, (dict, list)), f"Invalid JSON in {jf}"
+          print("CI_CORE_CHECK_PASSED")
+          EOF

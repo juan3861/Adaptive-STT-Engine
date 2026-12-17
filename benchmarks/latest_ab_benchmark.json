@@ -1,0 +1,144 @@
+{
+  "timestamp": "2026-12-04T03:36:04",
+  "hardware": "Radeon RX 580 Series (Vulkan0) + Intel Xeon E5-2697 v3 (AVX2)",
+  "model": "ggml-large-v3-turbo-q8_0.bin",
+  "summary": {
+    "raw_mean_wer": 0.1818,
+    "adaptive_mean_wer": 0.0909,
+    "wer_relative_reduction_pct": 50.0,
+    "raw_total_false_insertions": 5,
+    "adaptive_total_false_insertions": 0
+  },
+  "scenarios": [
+    {
+      "scenario_id": "clean_ptbr",
+      "scenario_label": "Voz Limpa PT-BR",
+      "duration_sec": 3.925,
+      "reference": "Olá, eu sou o AetherMind. Estou falando em português do Brasil.",
+      "detected_environment": "clean",
+      "estimated_snr_db": 50.0,
+      "raw_whisper": {
+        "text": "Olá, eu sou o Aitê Mind, estou falando em português do\n Brasil.",
+        "wer": 0.1818,
+        "cer": 0.05,
+        "false_insertions": 1,
+        "latency_ms": 3218.69,
+        "rtf": 0.82
+      },
+      "adaptive_stt": {
+        "text": "Olá, eu sou AetherMind, estou falando em português do Brasil.",
+        "wer": 0.0909,
+        "cer": 0.0333,
+        "false_insertions": 0,
+        "overall_confidence": 0.8751,
+        "decision": "accept_fast",
+        "latency_ms": 3253.97,
+        "rtf": 0.829
+      }
+    },
+    {
+      "scenario_id": "fan_noise",
+      "scenario_label": "Ventilador ao Fundo",
+      "duration_sec": 3.925,
+      "reference": "Olá, eu sou o AetherMind. Estou falando em português do Brasil.",
+      "detected_environment": "fan_stationary",
+      "estimated_snr_db": 11.01,
+      "raw_whisper": {
+        "text": "Olá, eu sou o Aeter Mind, estou falando em português do\n Brasil.",
+        "wer": 0.1818,
+        "cer": 0.0333,
+        "false_insertions": 1,
+        "latency_ms": 3136.92,
+        "rtf": 0.7992
+      },
+      "adaptive_stt": {
+        "text": "Olá, eu sou AetherMind, estou falando em português do Brasil.",
+        "wer": 0.0909,
+        "cer": 0.0333,
+        "false_insertions": 0,
+        "overall_confidence": 0.9723,
+        "decision": "consensus_merged",
+        "latency_ms": 6629.15,
+        "rtf": 1.689
+      }
+    },
+    {
+      "scenario_id": "tv_competing",
+      "scenario_label": "Televisão / Voz Secundária",
+      "duration_sec": 3.925,
+      "reference": "Olá, eu sou o AetherMind. Estou falando em português do Brasil.",
+      "detected_environment": "clean",
+      "estimated_snr_db": 50.0,
+      "raw_whisper": {
+        "text": "Olá, eu sou o Aeter Mint, estou falando em português do\n Brasil.",
+        "wer": 0.1818,
+        "cer": 0.05,
+        "false_insertions": 1,
+        "latency_ms": 3150.73,
+        "rtf": 0.8027
+      },
+      "adaptive_stt": {
+        "text": "Olá, eu sou AetherMind, estou falando em português do Brasil.",
+        "wer": 0.0909,
+        "cer": 0.0333,
+        "false_insertions": 0,
+        "overall_confidence": 0.885,
+        "decision": "accept_fast",
+        "latency_ms": 3276.0,
+        "rtf": 0.8347
+      }
+    },
+    {
+      "scenario_id": "digital_glitch",
+      "scenario_label": "Ruído / Cliques Digitais",
+      "duration_sec": 3.925,
+      "reference": "Olá, eu sou o AetherMind. Estou falando em português do Brasil.",
+      "detected_environment": "clean",
+      "estimated_snr_db": 32.75,
+      "raw_whisper": {
+        "text": "Olá, eu sou o Aeter Mind, estou falando em português do\n Brasil.",
+        "wer": 0.1818,
+        "cer": 0.0333,
+        "false_insertions": 1,
+        "latency_ms": 3157.2,
+        "rtf": 0.8044
+      },
+      "adaptive_stt": {
+        "text": "Olá, eu sou AetherMind, estou falando em português do Brasil.",
+        "wer": 0.0909,
+        "cer": 0.0333,
+        "false_insertions": 0,
+        "overall_confidence": 0.8707,
+        "decision": "accept_fast",
+        "latency_ms": 3254.92,
+        "rtf": 0.8293
+      }
+    },
+    {
+      "scenario_id": "ambient_silence",
+      "scenario_label": "Ambiente Sem Fala (Anti-Alucinação)",
+      "duration_sec": 3.0,
+      "reference": "",
+      "detected_environment": "silence",
+      "estimated_snr_db": 0.0,
+      "raw_whisper": {
+        "text": "Obrigado.",
+        "wer": 1.0,
+        "cer": 8.0,
+        "false_insertions": 1,
+        "latency_ms": 2975.25,
+        "rtf": 0.9918
+      },
+      "adaptive_stt": {
+        "text": "",
+        "wer": 0.0,
+        "cer": 0.0,
+        "false_insertions": 0,
+        "overall_confidence": 1.0,
+        "decision": "reject_non_speech",
+        "latency_ms": 52.42,
+        "rtf": 0.0175
+      }
+    }
+  ]
+}

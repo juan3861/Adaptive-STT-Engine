@@ -1,0 +1,124 @@
+{
+  "timestamp": "2026-12-16 09:15:09",
+  "health_v7": {
+    "status": "ok",
+    "version": "7.0.0",
+    "nemotron_streaming_o_n_active": true,
+    "parakeet_ptbr_active": true,
+    "parakeet_hotwords_and_logprobs": true,
+    "parakeet_micro_batching_active": true,
+    "native_dll_active": true,
+    "gpu_process_isolated": true,
+    "gpu_circuit_state": "CLOSED",
+    "whisper_gpu_healthy": true,
+    "whisper_gpu_error": "",
+    "distil_ptbr_judge_available": true,
+    "dual_parallel_consensus": true,
+    "webrtc_aec3_10ms_available": true,
+    "diarizer_multi_speaker_available": true,
+    "streaming_sortformer_available": true,
+    "dpdfnet4_available": true,
+    "dpdfnet2_available": true,
+    "voxlock_available": true,
+    "titanet_speaker_biometrics_loaded": true,
+    "redimnet_dual_biometrics_available": true,
+    "silero_vad_loaded": true,
+    "ten_vad_loaded": true,
+    "smart_turn_v3_available": true,
+    "livekit_semantic_eot_available": true,
+    "gtcrn_neural_denoiser_loaded": true,
+    "online_gtcrn_denoiser_available": true,
+    "dnsmos_p835_available": true,
+    "aecmos_available": true,
+    "zipformer_sed_loaded": true,
+    "arbiter_llm_available": true,
+    "whisper_available": true,
+    "fastconformer_orthogonal_available": true,
+    "zero_copy_ram_pipeline": true,
+    "openai_v1_compatible": true,
+    "deepgram_v1_listen_compatible": true,
+    "opus_ws_transport_available": true,
+    "opus_plc_available": true,
+    "webrtc_rtp_transport_available": true,
+    "wan_ice_servers_configured": false,
+    "active_webrtc_sessions": 0,
+    "prometheus_metrics_available": true,
+    "auth_required": false,
+    "wasapi_loopback_device": {
+      "index": 31,
+      "name": "HBTV-3203HD-1 (NVIDIA High Definition Audio) [Loopback]",
+      "sample_rate": 192000,
+      "channels": 2
+    },
+    "live_wasapi_aec_active": false,
+    "live_wasapi_aec_rms_dbfs": -120.0,
+    "room_noise_floor_dbfs": -52.0,
+    "room_calibrated": false
+  },
+  "streaming_sortformer_gtcrn": {
+    "online_gtcrn_active": true,
+    "overlap_detected": true,
+    "labels_observed": [
+      "Mestre Ruan",
+      "Speaker 1"
+    ],
+    "final_text": "Gravando a minha voz."
+  },
+  "dual_biometrics_and_dnsmos": {
+    "owner_titanet": 0.8056,
+    "owner_redimnet": 0.7205,
+    "foreign_blocked": true,
+    "dnsmos_clean_ovr": 3.773,
+    "dnsmos_noisy_ovr": 1.264
+  },
+  "chaos_concurrency": {
+    "concurrent_workers_completed": 8,
+    "worker_results": [
+      {
+        "worker": "http_ogg_1",
+        "text": "Gravando a minha voz para ver se. aí"
+      },
+      {
+        "worker": "http_ogg_2",
+        "text": "Gravando a minha voz para ver se."
+      },
+      {
+        "worker": "ws_opus_plc_1",
+        "plc_frames": 9,
+        "text": "Gravando a minha voz para ver se."
+      },
+      {
+        "worker": "ws_opus_plc_2",
+        "plc_frames": 9,
+        "text": "Gravando a minha voz para ver se."
+      },
+      {
+        "worker": "deepgram_pcm_1",
+        "text": "Olá, eu sou o AetherMind. Estou falando em português."
+      },
+      {
+        "worker": "deepgram_pcm_2",
+        "text": "Olá, eu sou o AetherMind. Estou falando em português."
+      },
+      {
+        "worker": "webrtc_rtp_1",
+        "text": "Gravando a minha voz."
+      },
+      {
+        "worker": "webrtc_rtp_2",
+        "text": "Gravando a minha voz."
+      }
+    ],
+    "gpu_chaos": {
+      "tripped_state": "OPEN",
+      "self_healed_closed": true
+    }
+  },
+  "metrics_end": {
+    "parakeet_batched_calls": 0,
+    "parakeet_max_batch_seen": 0,
+    "gpu_trip_count": 1,
+    "gpu_heal_count": 1,
+    "process_rss_mb": 3441.3
+  }
+}
