@@ -42,6 +42,12 @@ O **ADAPTIVE STT ENGINE v7.0** resolve isso atuando como um **córtex auditivo c
 
 > Quer o guia completo em linguagem 100% acessível? Veja também [`docs/GUIA_COMPLETO_PROJETO.md`](docs/GUIA_COMPLETO_PROJETO.md).
 
+### Dashboard v7.0 (captura real do sistema rodando)
+
+![Dashboard Adaptive STT Engine v7.0](docs/assets/dashboard_v7.png)
+
+*Painel web em `http://127.0.0.1:8096/`: compara "Sem Sistema (Whisper puro)" vs "Com Sistema (Adaptive STT v7.0)" lado a lado, com controles de Só Minha Voz (TitaNet + ReDimNet), Online GTCRN, Diarização Sortformer 4-Spk, VoxLock 0 dB, 3º Juiz Distil-Whisper, WebRTC AEC3 e seleção de transporte (PCM16 / Opus / WebRTC).*
+
 ---
 
 ## STT Comum vs. Adaptive STT Engine v7.0
